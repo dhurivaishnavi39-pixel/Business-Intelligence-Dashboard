@@ -1,0 +1,49 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,Customer_Segment,Region,City,Product,Category,Quantity,Unit_Price_INR,Discount_Percent,Net_Sales_INR,Month
+ORD001,2026-01-05,C001,Aarav,Consumer,West,Mumbai,Laptop,Electronics,1,55000,0,55000.0,2026-01
+ORD002,2026-01-10,C006,Ishita,Consumer,South,Chennai,Keyboard,Electronics,2,1800,5,3420.0,2026-01
+ORD003,2026-01-15,C011,Reyansh,Small Business,West,Nashik,Calculator,Stationery,3,900,10,2430.0,2026-01
+ORD004,2026-01-20,C005,Kabir,Corporate,East,Kolkata,Printer,Electronics,4,16000,0,64000.0,2026-01
+ORD005,2026-01-25,C010,Siya,Consumer,North,Chandigarh,Pen Set,Stationery,5,180,15,765.0,2026-01
+ORD006,2026-01-30,C003,Rohan,Consumer,West,Mumbai,Headphones,Electronics,2,2500,5,4750.0,2026-01
+ORD007,2026-02-04,C009,Vivaan,Corporate,South,Chennai,Notebook Pack,Stationery,1,250,0,250.0,2026-02
+ORD008,2026-02-09,C002,Anaya,Corporate,West,Nashik,Monitor,Electronics,6,14000,10,75600.0,2026-02
+ORD009,2026-02-14,C007,Arjun,Small Business,East,Patna,Bookshelf,Furniture,1,7500,0,7500.0,2026-02
+ORD010,2026-02-19,C001,Aarav,Consumer,North,Chandigarh,Smartphone,Electronics,2,22000,5,41800.0,2026-02
+ORD011,2026-02-24,C006,Ishita,Consumer,West,Mumbai,Desk,Furniture,3,9000,10,24300.0,2026-02
+ORD012,2026-03-01,C011,Reyansh,Small Business,South,Chennai,Laptop,Electronics,4,55000,0,220000.0,2026-03
+ORD013,2026-03-06,C005,Kabir,Corporate,North,Delhi,Office Chair,Furniture,5,6500,15,27625.0,2026-03
+ORD014,2026-03-11,C010,Siya,Consumer,East,Patna,Calculator,Stationery,2,900,5,1710.0,2026-03
+ORD015,2026-03-16,C003,Rohan,Consumer,North,Chandigarh,Keyboard,Electronics,1,1800,0,1800.0,2026-03
+ORD016,2026-03-21,C009,Vivaan,Corporate,West,Mumbai,Pen Set,Stationery,6,180,10,972.0,2026-03
+ORD017,2026-03-26,C002,Anaya,Corporate,South,Hyderabad,Printer,Electronics,1,16000,0,16000.0,2026-03
+ORD018,2026-03-31,C007,Arjun,Small Business,North,Delhi,Notebook Pack,Stationery,2,250,5,475.0,2026-03
+ORD019,2026-04-05,C001,Aarav,Consumer,East,Patna,Headphones,Electronics,3,2500,10,6750.0,2026-04
+ORD020,2026-04-10,C006,Ishita,Consumer,North,Chandigarh,Bookshelf,Furniture,4,7500,0,30000.0,2026-04
+ORD021,2026-04-15,C011,Reyansh,Small Business,West,Pune,Monitor,Electronics,5,14000,15,59500.0,2026-04
+ORD022,2026-04-20,C005,Kabir,Corporate,South,Hyderabad,Desk,Furniture,2,9000,5,17100.0,2026-04
+ORD023,2026-04-25,C010,Siya,Consumer,North,Delhi,Smartphone,Electronics,1,22000,0,22000.0,2026-04
+ORD024,2026-04-30,C003,Rohan,Consumer,East,Patna,Office Chair,Furniture,6,6500,10,35100.0,2026-04
+ORD025,2026-05-05,C009,Vivaan,Corporate,South,Bengaluru,Laptop,Electronics,1,55000,0,55000.0,2026-05
+ORD026,2026-05-10,C002,Anaya,Corporate,West,Pune,Keyboard,Electronics,2,1800,5,3420.0,2026-05
+ORD027,2026-05-15,C007,Arjun,Small Business,South,Hyderabad,Calculator,Stationery,3,900,10,2430.0,2026-05
+ORD028,2026-05-20,C001,Aarav,Consumer,North,Delhi,Printer,Electronics,4,16000,0,64000.0,2026-05
+ORD029,2026-05-25,C006,Ishita,Consumer,East,Bhubaneswar,Pen Set,Stationery,5,180,15,765.0,2026-05
+ORD030,2026-05-30,C011,Reyansh,Small Business,South,Bengaluru,Headphones,Electronics,2,2500,5,4750.0,2026-05
+ORD031,2026-06-04,C005,Kabir,Corporate,West,Pune,Notebook Pack,Stationery,1,250,0,250.0,2026-06
+ORD032,2026-06-09,C010,Siya,Consumer,South,Hyderabad,Monitor,Electronics,6,14000,10,75600.0,2026-06
+ORD033,2026-06-14,C003,Rohan,Consumer,North,Jaipur,Bookshelf,Furniture,1,7500,0,7500.0,2026-06
+ORD034,2026-06-19,C009,Vivaan,Corporate,East,Bhubaneswar,Smartphone,Electronics,2,22000,5,41800.0,2026-06
+ORD035,2026-06-24,C002,Anaya,Corporate,South,Bengaluru,Desk,Furniture,3,9000,10,24300.0,2026-06
+ORD036,2026-06-29,C007,Arjun,Small Business,West,Pune,Laptop,Electronics,4,55000,0,220000.0,2026-06
+ORD037,2026-07-04,C001,Aarav,Consumer,East,Kolkata,Office Chair,Furniture,5,6500,15,27625.0,2026-07
+ORD038,2026-07-09,C006,Ishita,Consumer,North,Jaipur,Calculator,Stationery,2,900,5,1710.0,2026-07
+ORD039,2026-07-14,C011,Reyansh,Small Business,East,Bhubaneswar,Keyboard,Electronics,1,1800,0,1800.0,2026-07
+ORD040,2026-07-19,C005,Kabir,Corporate,South,Bengaluru,Pen Set,Stationery,6,180,10,972.0,2026-07
+ORD041,2026-07-24,C010,Siya,Consumer,West,Nashik,Printer,Electronics,1,16000,0,16000.0,2026-07
+ORD042,2026-07-29,C003,Rohan,Consumer,East,Kolkata,Notebook Pack,Stationery,2,250,5,475.0,2026-07
+ORD043,2026-08-03,C009,Vivaan,Corporate,North,Jaipur,Headphones,Electronics,3,2500,10,6750.0,2026-08
+ORD044,2026-08-08,C002,Anaya,Corporate,East,Bhubaneswar,Bookshelf,Furniture,4,7500,0,30000.0,2026-08
+ORD045,2026-08-13,C007,Arjun,Small Business,South,Chennai,Monitor,Electronics,5,14000,15,59500.0,2026-08
+ORD046,2026-08-18,C001,Aarav,Consumer,West,Nashik,Desk,Furniture,2,9000,5,17100.0,2026-08
+ORD047,2026-08-23,C006,Ishita,Consumer,East,Kolkata,Smartphone,Electronics,1,22000,0,22000.0,2026-08
+ORD048,2026-08-28,C011,Reyansh,Small Business,North,Jaipur,Office Chair,Furniture,6,6500,10,35100.0,2026-08
